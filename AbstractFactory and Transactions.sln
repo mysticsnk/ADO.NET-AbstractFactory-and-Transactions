@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1", "Task1\Task1.csproj", "{EDE0A0C5-0CD3-49F8-BA3A-33D8F1E189DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2", "Task2\Task2.csproj", "{66B2BD20-A947-470A-8D20-7C3A4AE2055E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task3", "Task3\Task3.csproj", "{7E71C79B-4C37-4A78-B3BE-2A02146744EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDE0A0C5-0CD3-49F8-BA3A-33D8F1E189DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDE0A0C5-0CD3-49F8-BA3A-33D8F1E189DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDE0A0C5-0CD3-49F8-BA3A-33D8F1E189DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDE0A0C5-0CD3-49F8-BA3A-33D8F1E189DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66B2BD20-A947-470A-8D20-7C3A4AE2055E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B2BD20-A947-470A-8D20-7C3A4AE2055E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66B2BD20-A947-470A-8D20-7C3A4AE2055E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66B2BD20-A947-470A-8D20-7C3A4AE2055E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E71C79B-4C37-4A78-B3BE-2A02146744EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E71C79B-4C37-4A78-B3BE-2A02146744EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E71C79B-4C37-4A78-B3BE-2A02146744EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E71C79B-4C37-4A78-B3BE-2A02146744EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
